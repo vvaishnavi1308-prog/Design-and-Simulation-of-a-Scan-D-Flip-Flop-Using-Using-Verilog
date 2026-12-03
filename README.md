@@ -144,7 +144,8 @@ endmodule
 
 ### Simulation Waveforms
 
-//Attach the simulatation waveform here
+<img width="1917" height="1022" alt="EXP10 - Output Waveform" src="https://github.com/user-attachments/assets/d5b134fd-f658-4c4d-ad2f-219f47517e5e" />
+
 
 
 ## Results
